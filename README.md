@@ -1,4 +1,4 @@
-# 🌍 COVID-19 Business Impact Dashboard — v2 (Python + Tableau)
+# 🌍 COVID-19 Business Impact Dashboard  (Python + Tableau)
 
 🔗 **Live Dashboard:** [View on Tableau Public]([https://public.tableau.com/views/your-dashboard-link](https://public.tableau.com/views/your-dashboard-link))
 
@@ -75,4 +75,15 @@ It measures how **government policies** and **public mobility patterns** influen
 ---
 
 ## 📁 Repository Structure
+
+Covid19_Business_Impact_v2/
+├── data/
+│ ├── raw/ # raw + synthetic sample data
+│ └── processed/ # cleaned CSV ready for Tableau
+├── images/ # charts & screenshots
+├── notebooks/ # Jupyter notebook for ETL + API fetch
+├── tableau/ # dashboard build guide
+└── README.md # documentation (this file)
+
+
 
